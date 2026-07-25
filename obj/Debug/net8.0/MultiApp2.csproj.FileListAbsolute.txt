@@ -1,0 +1,14 @@
+C:\Dev\MultiApp2\bin\Debug\net8.0\MultiApp2.exe
+C:\Dev\MultiApp2\bin\Debug\net8.0\MultiApp2.deps.json
+C:\Dev\MultiApp2\bin\Debug\net8.0\MultiApp2.runtimeconfig.json
+C:\Dev\MultiApp2\bin\Debug\net8.0\MultiApp2.dll
+C:\Dev\MultiApp2\bin\Debug\net8.0\MultiApp2.pdb
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.AssemblyInfoInputs.cache
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.AssemblyInfo.cs
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.csproj.CoreCompileInputs.cache
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.dll
+C:\Dev\MultiApp2\obj\Debug\net8.0\refint\MultiApp2.dll
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.pdb
+C:\Dev\MultiApp2\obj\Debug\net8.0\MultiApp2.genruntimeconfig.cache
+C:\Dev\MultiApp2\obj\Debug\net8.0\ref\MultiApp2.dll
