@@ -96,8 +96,85 @@ public class Games
 
     public void slotMachine()
     {
+        while (true)
+        {
+            
+        Random random = new Random();
+
+        int slot1 = 0,slot2 = 0, slot3 = 0;
+
+        Console.Clear();
+        Console.WriteLine("[Bem vindo ao Slot-Machine]\n[Pressione para começar!]");
+
+        Console.ReadKey();
+
+        for (int i = 0; i < 5; i++)
+        {
+
+         slot1 = random.Next(1,6);
+        Thread.Sleep(200);
+        Console.Clear();
+        Console.Write(slot1 + " ");
+
+        }
+
+        for (int i = 0; i < 5; i++)
+        {
+
+            slot2 = random.Next(1,6);
+            Thread.Sleep(300);
+            Console.Clear();
+            Console.Write(slot1 + " ");
+            Console.Write(slot2 + " ");
+
+        }
+
+        for (int i = 0; i < 5; i++)
+        {
+
+            slot3 = random.Next(1,6);
+            Thread.Sleep(300);
+            Console.Clear();
+            Console.Write(slot1 + " ");
+            Console.Write(slot2 + " ");
+            Console.Write(slot3);
+
+        }
+
+        Thread.Sleep(900);
+
+
+        if (slot1 == slot2 && slot2 == slot3 || slot1 == slot2 - 1 && slot3 == slot2 +  1 || slot1 == slot2 + 1 && slot3 == slot2 - 1)
+        {
+            Console.WriteLine("\nJACKPOT!");
+        }
+
+        else
+        {
+            Console.WriteLine("\nVocê Perdeu!");
+        }
+        Thread.Sleep(1300);
         
-    }
+        Console.WriteLine("[Tentar de novo?]");
+        Console.WriteLine("[1] - Jogar Novamente");
+        Console.WriteLine("[2] - Sair");
+        int option = Convert.ToInt32(Console.ReadLine());
+
+            switch (option)
+            {
+                case 1:
+                break;
+
+                case 2:
+                return;
+
+                default:
+                Console.WriteLine("[Opção Invalida! Pressione para sair]");
+                Console.ReadKey();
+                return;
+            }
+        }
+}
 
     public void rpg()
     {

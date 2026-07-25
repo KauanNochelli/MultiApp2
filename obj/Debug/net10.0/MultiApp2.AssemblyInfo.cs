@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MultiApp2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c103f4b447d8748ce74f8c8a7e92b6eb3b3d98c3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fc6dd6cbbc1940ba3c0b43ab0df01f62e42228c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("MultiApp2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MultiApp2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
