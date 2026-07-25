@@ -178,6 +178,77 @@ public class Games
 
     public void rpg()
     {
+        while (true)
+        {
+            Random random = new Random();
+            int monsterlife = 10;
+            int playerlife = 10;
+            int attack = random.Next(1, 5);
+
+
+            Console.WriteLine("[Bem vindo a um rpg de turno simples. Pressione para começar!]");
+            Console.ReadKey();
+
+            do
+            {
+                attack = random.Next(1, 5);
+                Console.Clear();
+                Console.WriteLine("Monster Life: " + monsterlife);
+                Console.WriteLine("Player Life: " + playerlife);
+                Console.WriteLine(" ");
+
+                Thread.Sleep(3000);
+                Console.WriteLine("Doing a attack...");
+                Thread.Sleep(3000);
+                monsterlife -= attack;
+                Console.WriteLine("Monster Life: " + monsterlife);
+                Console.WriteLine(" ");
         
+                if (monsterlife > 0)
+                {
+                    attack = random.Next(1, 5);
+                    Thread.Sleep(3000);
+                    Console.WriteLine("Monster is attacking...");
+                    Thread.Sleep(3000);
+                    playerlife -= attack;
+                    Console.WriteLine("Player Life: " + playerlife);
+                    Thread.Sleep(3000);
+                    Console.WriteLine(" ");
+                }
+                else if (monsterlife <= 0)
+                {
+                    Console.WriteLine("Monster is dead!");
+            
+                }
+                else if (playerlife <= 0)
+                {
+                    Console.WriteLine("Player is dead!");
+            
+                }
+
+    
+            } while (monsterlife > 0 && playerlife > 0);
+
+            Console.ReadKey();
+            Console.WriteLine("[Jogar Novamente?]");
+            Console.WriteLine("[1] - Sim");
+            Console.WriteLine("[2] - Sair");
+
+            int opcao = Convert.ToInt32(Console.ReadLine());
+
+            switch (opcao)
+            {
+                case 1:
+                break;
+
+                case 2:
+                return;
+
+                default:
+                Console.WriteLine("Opção Invalida. Pressione para sair.");
+                Console.ReadKey();
+                return;
+            }
+        }
     }
 }
