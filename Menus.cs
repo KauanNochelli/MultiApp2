@@ -116,7 +116,7 @@ public class Menus
                 return;
                 
                 default:
-                Console.WriteLine("Opção invalida! voltando...");
+                Console.WriteLine("Opção invalida! Tente Novamente");
                 Thread.Sleep(2000);
                 break;
             }
@@ -126,9 +126,12 @@ public class Menus
 
     public void AreaMenu()
     {
+        while (true)
+        {
+
         Console.Clear();
         Console.WriteLine("======================================================================================");
-        Console.WriteLine("Bem-vindo à Calculadora de Área! O que você gostaria de calcular?");
+        Console.WriteLine("[Bem-vindo à Calculadora de Área! O que você gostaria de calcular?]");
         Console.WriteLine("[1] - Área do Quadrado  ");
         Console.WriteLine("[2] - Área do Retângulo ");
         Console.WriteLine("[3] - Área do Círculo   ");
@@ -138,5 +141,37 @@ public class Menus
         Console.WriteLine("======================================================================================");
 
         string? option = Console.ReadLine();
+
+        switch (option)
+        {
+            case "1":
+            areas.Quadrado();
+            break;
+
+            case "2":
+            areas.Retangulo();
+            break;
+
+            case "3":
+            areas.Circulo();
+            break;
+
+            case "4":
+            areas.Triangulo();
+            break;
+
+            case "5":
+            areas.Trapezio();
+            break;
+
+            case "6":
+            return;
+
+            default:
+                Console.WriteLine("Opção invalida! Tente Novamente");
+                Thread.Sleep(2000);
+                break;
+        }
+        }
     }
 }

@@ -33,10 +33,10 @@ public class Operations
 
     public void multiplicar()
     {
-        Console.WriteLine("Digite o primeiro número para operar");
+        Console.WriteLine("[Digite o primeiro número para operar]");
         double num1 = Convert.ToDouble(Console.ReadLine());
 
-        Console.WriteLine("Digite um segundo número para operar");
+        Console.WriteLine("[Digite um segundo número para operar]");
         double num2 = Convert.ToDouble(Console.ReadLine());
 
         double resultado = num1 * num2;
@@ -47,10 +47,10 @@ public class Operations
 
     public void dividir()
     {
-        Console.WriteLine("Digite o primeiro número para operar");
+        Console.WriteLine("[Digite o primeiro número para operar]");
         double num1 = Convert.ToDouble(Console.ReadLine());
 
-        Console.WriteLine("Digite um segundo número para operar");
+        Console.WriteLine("[Digite um segundo número para operar]");
         double num2 = Convert.ToDouble(Console.ReadLine());
 
         double resultado = num1 / num2;
@@ -61,10 +61,10 @@ public class Operations
 
     public void elevar()
     {
-        Console.WriteLine("Digite o primeiro número para operar");
+        Console.WriteLine("[Digite o primeiro número para operar]");
         double num1 = Convert.ToDouble(Console.ReadLine());
 
-        Console.WriteLine("Digite um segundo número para operar");
+        Console.WriteLine("[Digite um segundo número para operar]");
         double num2 = Convert.ToDouble(Console.ReadLine());
 
         double resultado = Math.Pow(num1,num2);
